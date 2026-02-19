@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Nebula Chronicles: The Ultimate Experience",
+  "description": "An immersive cinematic hub for the Nebula Chronicles franchise, featuring character showcases, interactive timelines, and a live AI archivist.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
